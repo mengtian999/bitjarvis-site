@@ -354,8 +354,8 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <p class="dl-desc" data-i18n="dl.winDesc">Поддържа Windows 10 и по-нови, 64-бит.</p>
             <p class="dl-req" data-i18n="dl.winReq">Системни изисквания: Windows 10 / 11 · 64-бит · 4GB+ RAM</p>
             <div class="dl-actions">
-              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-i18n="dl.storeBtn">Вземи от Microsoft Store →</a>
-              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-i18n="dl.exeBtn">Директно изтегляне (.exe) →</a>
+              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-umami-event="dl-store" data-i18n="dl.storeBtn">Вземи от Microsoft Store →</a>
+              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-umami-event="dl-win" data-i18n="dl.exeBtn">Директно изтегляне (.exe) →</a>
             </div>
           </div>
         </div>
@@ -366,7 +366,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.macDesc">Поддържа macOS 12 и по-нови, Apple Silicon и Intel.</div>
             <div class="dl-req" data-i18n="dl.macReq">Системни изисквания: macOS 12+ · Apple Silicon / Intel</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Изтегли →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-mac" data-i18n="dl.dlBtn">Изтегли →</a>
             </div>
           </div>
         </div>
@@ -377,7 +377,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.linuxDesc">Поддържа основните Linux дистрибуции, формати AppImage и .deb.</div>
             <div class="dl-req" data-i18n="dl.linuxReq">Системни изисквания: Ubuntu 20.04+ / Fedora 36+ · 64-бит</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Изтегли →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-linux" data-i18n="dl.dlBtn">Изтегли →</a>
             </div>
           </div>
         </div>
@@ -401,7 +401,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.iosDesc">Поддържа iOS 15 и по-нови.</div>
             <div class="dl-req" data-i18n="dl.iosReq">Системни изисквания: iOS 15+ · iPhone / iPad</div>
             <div class="dl-actions">
-              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-i18n="dl.mobBtn">Вземи →</a>
+              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-umami-event="dl-ios" data-i18n="dl.mobBtn">Вземи →</a>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.andDesc">Поддържа Android 8.0 и по-нови.</div>
             <div class="dl-req" data-i18n="dl.andReq">Системни изисквания: Android 8.0+ · 4GB+ RAM</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-i18n="dl.mobBtn">Вземи →</a>
+              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-umami-event="dl-android" data-i18n="dl.mobBtn">Вземи →</a>
             </div>
           </div>
         </div>
@@ -574,5 +574,6 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
   });
 })();
 </script>
+<script defer src="https://stats.bitjarvis.chat/script.js" data-website-id="ec1eaf89-abc3-4cce-8f30-7a8ab06aa48e"></script>
 </body>
 </html>

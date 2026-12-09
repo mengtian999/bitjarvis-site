@@ -354,8 +354,8 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <p class="dl-desc" data-i18n="dl.winDesc">Supporta Windows 10 e superiori, 64 bit.</p>
             <p class="dl-req" data-i18n="dl.winReq">Requisiti: Windows 10 / 11 · 64 bit · 4 GB+ di RAM</p>
             <div class="dl-actions">
-              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-i18n="dl.storeBtn">Ottieni da Microsoft Store →</a>
-              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-i18n="dl.exeBtn">Download diretto (.exe) →</a>
+              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-umami-event="dl-store" data-i18n="dl.storeBtn">Ottieni da Microsoft Store →</a>
+              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-umami-event="dl-win" data-i18n="dl.exeBtn">Download diretto (.exe) →</a>
             </div>
           </div>
         </div>
@@ -366,7 +366,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.macDesc">Supporta macOS 12 e superiori, sia Apple Silicon sia Intel.</div>
             <div class="dl-req" data-i18n="dl.macReq">Requisiti: macOS 12+ · Apple Silicon / Intel</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Scarica →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-mac" data-i18n="dl.dlBtn">Scarica →</a>
             </div>
           </div>
         </div>
@@ -377,7 +377,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.linuxDesc">Supporta le principali distribuzioni Linux, nei formati AppImage e .deb.</div>
             <div class="dl-req" data-i18n="dl.linuxReq">Requisiti: Ubuntu 20.04+ / Fedora 36+ · 64 bit</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Scarica →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-linux" data-i18n="dl.dlBtn">Scarica →</a>
             </div>
           </div>
         </div>
@@ -401,7 +401,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.iosDesc">Supporta iOS 15 e superiori.</div>
             <div class="dl-req" data-i18n="dl.iosReq">Requisiti: iOS 15+ · iPhone / iPad</div>
             <div class="dl-actions">
-              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-i18n="dl.mobBtn">Ottieni →</a>
+              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-umami-event="dl-ios" data-i18n="dl.mobBtn">Ottieni →</a>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.andDesc">Supporta Android 8.0 e superiori.</div>
             <div class="dl-req" data-i18n="dl.andReq">Requisiti: Android 8.0+ · 4 GB+ di RAM</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-i18n="dl.mobBtn">Ottieni →</a>
+              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-umami-event="dl-android" data-i18n="dl.mobBtn">Ottieni →</a>
             </div>
           </div>
         </div>
@@ -574,5 +574,6 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
   });
 })();
 </script>
+<script defer src="https://stats.bitjarvis.chat/script.js" data-website-id="ec1eaf89-abc3-4cce-8f30-7a8ab06aa48e"></script>
 </body>
 </html>

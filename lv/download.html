@@ -354,8 +354,8 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <p class="dl-desc" data-i18n="dl.winDesc">Atbalsta Windows 10 un jaunāku, 64 biti.</p>
             <p class="dl-req" data-i18n="dl.winReq">Sistēmas prasības: Windows 10 / 11 · 64 biti · 4GB+ RAM</p>
             <div class="dl-actions">
-              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-i18n="dl.storeBtn">No Microsoft Store →</a>
-              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-i18n="dl.exeBtn">Tieša lejupielāde (.exe) →</a>
+              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-umami-event="dl-store" data-i18n="dl.storeBtn">No Microsoft Store →</a>
+              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-umami-event="dl-win" data-i18n="dl.exeBtn">Tieša lejupielāde (.exe) →</a>
             </div>
           </div>
         </div>
@@ -366,7 +366,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.macDesc">Atbalsta macOS 12 un jaunāku, Apple Silicon un Intel.</div>
             <div class="dl-req" data-i18n="dl.macReq">Sistēmas prasības: macOS 12+ · Apple Silicon / Intel</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Lejupielādēt →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-mac" data-i18n="dl.dlBtn">Lejupielādēt →</a>
             </div>
           </div>
         </div>
@@ -377,7 +377,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.linuxDesc">Atbalsta galvenos Linux distribūcijus, AppImage un .deb formāti.</div>
             <div class="dl-req" data-i18n="dl.linuxReq">Sistēmas prasības: Ubuntu 20.04+ / Fedora 36+ · 64 biti</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">Lejupielādēt →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-linux" data-i18n="dl.dlBtn">Lejupielādēt →</a>
             </div>
           </div>
         </div>
@@ -401,7 +401,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.iosDesc">Atbalsta iOS 15 un jaunāku.</div>
             <div class="dl-req" data-i18n="dl.iosReq">Sistēmas prasības: iOS 15+ · iPhone / iPad</div>
             <div class="dl-actions">
-              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-i18n="dl.mobBtn">Iegūt →</a>
+              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-umami-event="dl-ios" data-i18n="dl.mobBtn">Iegūt →</a>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.andDesc">Atbalsta Android 8.0 un jaunāku.</div>
             <div class="dl-req" data-i18n="dl.andReq">Sistēmas prasības: Android 8.0+ · 4GB+ RAM</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-i18n="dl.mobBtn">Iegūt →</a>
+              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-umami-event="dl-android" data-i18n="dl.mobBtn">Iegūt →</a>
             </div>
           </div>
         </div>
@@ -574,5 +574,6 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
   });
 })();
 </script>
+<script defer src="https://stats.bitjarvis.chat/script.js" data-website-id="ec1eaf89-abc3-4cce-8f30-7a8ab06aa48e"></script>
 </body>
 </html>

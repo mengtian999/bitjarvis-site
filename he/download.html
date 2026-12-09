@@ -354,8 +354,8 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <p class="dl-desc" data-i18n="dl.winDesc">תומך ב-Windows 10 ומעלה, 64 סיביות.</p>
             <p class="dl-req" data-i18n="dl.winReq">דרישות מערכת: Windows 10 / 11 · 64 סיביות · 4GB+ זיכרון</p>
             <div class="dl-actions">
-              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-i18n="dl.storeBtn">הורד מ-Microsoft Store →</a>
-              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-i18n="dl.exeBtn">הורדה ישירה (.exe) →</a>
+              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-umami-event="dl-store" data-i18n="dl.storeBtn">הורד מ-Microsoft Store →</a>
+              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-umami-event="dl-win" data-i18n="dl.exeBtn">הורדה ישירה (.exe) →</a>
             </div>
           </div>
         </div>
@@ -366,7 +366,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.macDesc">תומך ב-macOS 12 ומעלה, Apple Silicon ו-Intel.</div>
             <div class="dl-req" data-i18n="dl.macReq">דרישות מערכת: macOS 12+ · Apple Silicon / Intel</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">הורדה →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-mac" data-i18n="dl.dlBtn">הורדה →</a>
             </div>
           </div>
         </div>
@@ -377,7 +377,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.linuxDesc">תומך בהפצות Linux המרכזיות, בפורמט AppImage ו-.deb.</div>
             <div class="dl-req" data-i18n="dl.linuxReq">דרישות מערכת: Ubuntu 20.04+ / Fedora 36+ · 64 סיביות</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">הורדה →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-linux" data-i18n="dl.dlBtn">הורדה →</a>
             </div>
           </div>
         </div>
@@ -401,7 +401,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.iosDesc">תומך ב-iOS 15 ומעלה.</div>
             <div class="dl-req" data-i18n="dl.iosReq">דרישות מערכת: iOS 15+ · iPhone / iPad</div>
             <div class="dl-actions">
-              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-i18n="dl.mobBtn">קבל →</a>
+              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-umami-event="dl-ios" data-i18n="dl.mobBtn">קבל →</a>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.andDesc">תומך ב-Android 8.0 ומעלה.</div>
             <div class="dl-req" data-i18n="dl.andReq">דרישות מערכת: Android 8.0+ · 4GB+ זיכרון</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-i18n="dl.mobBtn">קבל →</a>
+              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-umami-event="dl-android" data-i18n="dl.mobBtn">קבל →</a>
             </div>
           </div>
         </div>
@@ -574,5 +574,6 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
   });
 })();
 </script>
+<script defer src="https://stats.bitjarvis.chat/script.js" data-website-id="ec1eaf89-abc3-4cce-8f30-7a8ab06aa48e"></script>
 </body>
 </html>

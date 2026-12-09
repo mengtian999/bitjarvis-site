@@ -354,8 +354,8 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <p class="dl-desc" data-i18n="dl.winDesc">Windows 10 മുതൽ മുകളിലേക്ക് പിന്തുണ, 64-ബിറ്റ്.</p>
             <p class="dl-req" data-i18n="dl.winReq">സിസ്റ്റം ആവശ്യകത: Windows 10 / 11 · 64-ബിറ്റ് · 4GB+ റാം</p>
             <div class="dl-actions">
-              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-i18n="dl.storeBtn">Microsoft Store-ൽ നിന്ന് വാങ്ങൂ →</a>
-              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-i18n="dl.exeBtn">നേരിട്ട് ഡൗൺലോഡ് (.exe) →</a>
+              <a href="https://apps.microsoft.com/detail/9NDTH1XFP2JM" class="dl-btn dl-btn-p" id="storeBtn" data-umami-event="dl-store" data-i18n="dl.storeBtn">Microsoft Store-ൽ നിന്ന് വാങ്ങൂ →</a>
+              <a href="https://github.com/mengtian999/bitjarvis/releases/latest" class="dl-btn dl-btn-g" data-dl="win" data-umami-event="dl-win" data-i18n="dl.exeBtn">നേരിട്ട് ഡൗൺലോഡ് (.exe) →</a>
             </div>
           </div>
         </div>
@@ -366,7 +366,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.macDesc">macOS 12 മുതൽ മുകളിലേക്ക് പിന്തുണ, Apple Silicon, Intel എന്നിവ രണ്ടും.</div>
             <div class="dl-req" data-i18n="dl.macReq">സിസ്റ്റം ആവശ്യകത: macOS 12+ · Apple Silicon / Intel</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">ഡൗൺലോഡ് →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-mac" data-i18n="dl.dlBtn">ഡൗൺലോഡ് →</a>
             </div>
           </div>
         </div>
@@ -377,7 +377,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.linuxDesc">പ്രധാന Linux ഡിസ്ട്രിബ്യൂഷനുകൾ പിന്തുണയ്ക്കുന്നു, AppImage, .deb ഫോർമാറ്റ്.</div>
             <div class="dl-req" data-i18n="dl.linuxReq">സിസ്റ്റം ആവശ്യകത: Ubuntu 20.04+ / Fedora 36+ · 64-ബിറ്റ്</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-i18n="dl.dlBtn">ഡൗൺലോഡ് →</a>
+              <a href="https://github.com/mengtian999/Bitjarvis/releases/latest" class="dl-btn dl-btn-p" data-umami-event="dl-linux" data-i18n="dl.dlBtn">ഡൗൺലോഡ് →</a>
             </div>
           </div>
         </div>
@@ -401,7 +401,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.iosDesc">iOS 15 മുതൽ മുകളിലേക്ക് പിന്തുണ.</div>
             <div class="dl-req" data-i18n="dl.iosReq">സിസ്റ്റം ആവശ്യകത: iOS 15+ · iPhone / iPad</div>
             <div class="dl-actions">
-              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-i18n="dl.mobBtn">വാങ്ങൂ →</a>
+              <a href="https://apps.apple.com/us/app/id6836590085" class="dl-btn dl-btn-p" data-umami-event="dl-ios" data-i18n="dl.mobBtn">വാങ്ങൂ →</a>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
             <div class="dl-desc" data-i18n="dl.andDesc">Android 8.0 മുതൽ മുകളിലേക്ക് പിന്തുണ.</div>
             <div class="dl-req" data-i18n="dl.andReq">സിസ്റ്റം ആവശ്യകത: Android 8.0+ · 4GB+ റാം</div>
             <div class="dl-actions">
-              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-i18n="dl.mobBtn">വാങ്ങൂ →</a>
+              <a href="https://github.com/mengtian999/jarvis/releases/latest" class="dl-btn dl-btn-p" data-dl="android" data-umami-event="dl-android" data-i18n="dl.mobBtn">വാങ്ങൂ →</a>
             </div>
           </div>
         </div>
@@ -574,5 +574,6 @@ html[data-theme="light"] .lang-panel{box-shadow:0 16px 40px rgba(0,0,0,.12)}
   });
 })();
 </script>
+<script defer src="https://stats.bitjarvis.chat/script.js" data-website-id="ec1eaf89-abc3-4cce-8f30-7a8ab06aa48e"></script>
 </body>
 </html>
