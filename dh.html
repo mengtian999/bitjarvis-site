@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>点火计划 · 你有想法，我们点火</title>
-<meta name="description" content="你有想法，我们点火。出完整技术栈 + 全球上架 + 软著，你出点子 + 运营。80/20 分成，累计到手 1 万随时带走。">
+<title>点火计划 · 一个念头，就来试一试</title>
+<meta name="description" content="点火计划升级：一个念头就来试一试。出完整技术栈 + 全球上架 + 软著；先调研现有产品，能满足就不折腾。盈利项目找运营搭子，非盈利项目解决具体问题。">
 <style>
   :root {
     --bg: #FAF6EF;
@@ -36,7 +36,7 @@
   .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
   .brand { font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-weight: 700; letter-spacing: 0.05em; font-size: 16px; }
   .brand span { color: var(--accent); }
-  .nav-links { display: flex; gap: 28px; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 14px; }
+  .nav-links { display: flex; gap: 24px; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 14px; }
   .nav-links a { color: var(--ink); text-decoration: none; }
   .nav-links a:hover { color: var(--accent); }
 
@@ -67,7 +67,7 @@
     font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif;
     color: var(--muted);
     font-size: clamp(16px, 2vw, 20px);
-    max-width: 620px;
+    max-width: 680px;
     margin: 0 auto 40px;
     line-height: 1.7;
   }
@@ -106,26 +106,60 @@
   }
 
   /* MODEL */
-  .model-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+  .model-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 28px; }
   .model-card {
     background: var(--card);
-    padding: 36px 32px;
+    padding: 32px 28px;
     border: 1px solid var(--line);
   }
   .model-card .label { font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 13px; color: var(--accent); letter-spacing: 0.1em; margin-bottom: 14px; font-weight: 600; }
-  .model-card h3 { font-size: 22px; margin-bottom: 16px; }
+  .model-card h3 { font-size: 21px; margin-bottom: 16px; }
   .model-card ul { list-style: none; }
   .model-card li { padding: 8px 0; color: var(--muted); font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 15px; }
   .model-card li::before { content: "·"; color: var(--accent); margin-right: 10px; font-weight: 700; }
+  .model-note {
+    text-align: center;
+    color: var(--muted);
+    font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif;
+    font-size: 15px;
+  }
+  .model-note b { color: var(--ink); }
 
+  /* POOL */
+  .pool-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 28px; }
+  .pool-step { background: var(--card); border: 1px solid var(--line); padding: 28px 22px; }
+  .pool-step .no {
+    font-family: "Space Grotesk", "Inter", "Source Han Sans SC", sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .pool-step h3 { font-size: 18px; margin-bottom: 10px; }
+  .pool-step p { color: var(--muted); font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 14px; line-height: 1.8; }
+  .pool-note {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    padding: 22px 26px;
+    color: var(--muted);
+    font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .pool-note b { color: var(--ink); }
+  .pool-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+  /* RULES */
   .rules {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   .rule {
     text-align: center;
-    padding: 28px 16px;
+    padding: 30px 20px;
     background: var(--card);
     border-top: 3px solid var(--accent);
   }
@@ -166,6 +200,14 @@
   .faq-item p { padding: 0 0 22px; color: var(--muted); line-height: 1.85; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 15px; max-width: 780px; }
 
   /* CONTACT */
+  .chips { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+  .chip {
+    border: 1.5px solid var(--ink);
+    padding: 10px 24px;
+    font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+  }
   .contact-wrap {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
@@ -178,8 +220,6 @@
   .contact-info h3 { font-size: 24px; margin-bottom: 14px; }
   .contact-info p { color: var(--muted); margin-bottom: 20px; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; }
   .contact-info .q-text { font-size: 14px; color: var(--muted); margin-bottom: 10px; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; }
-  .contact-info ol { padding-left: 20px; font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 15px; }
-  .contact-info ol li { margin: 6px 0; }
   .contact-card { text-align: center; }
   .contact-card .qr-slot {
     padding: 24px;
@@ -207,7 +247,7 @@
     text-align: center;
   }
 
-  /* 二维码全屏预览层：点击二维码弹出干净的大图，长按识别更可靠 */
+  /* 二维码全屏预览层 */
   .qr-preview {
     position: fixed;
     top: 0;
@@ -247,12 +287,17 @@
   /* FOOTER */
   footer { border-top: 1px solid var(--line); padding: 32px 0; text-align: center; color: var(--muted); font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 13px; }
 
+  @media (max-width: 900px) {
+    .pool-steps { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 768px) {
     .container { padding: 0 20px; }
     .hero { padding: 72px 0 56px; }
     section { padding: 60px 0; }
     .model-grid { grid-template-columns: 1fr; }
     .rules { grid-template-columns: 1fr; }
+    .pool-steps { grid-template-columns: 1fr; }
+    .pool-notes { grid-template-columns: 1fr; }
     .contact-wrap { grid-template-columns: 1fr; padding: 32px 24px; }
     .nav-links { display: none; }
   }
@@ -265,6 +310,7 @@
     <div class="brand">点火<span>计划</span></div>
     <nav class="nav-links">
       <a href="#model">模式</a>
+      <a href="#pool">项目池</a>
       <a href="#rules">规则</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">申请</a>
@@ -275,10 +321,10 @@
 <section class="hero">
   <div class="container">
     <h1 class="slogan">你有想法，我们<em>点火</em>。</h1>
-    <p class="subtitle">出完整技术栈 + 全球上架 + 软著。你出点子 + 运营。<br>项目到账 1 万，随时带走。</p>
+    <p class="subtitle">一个念头，就来试一试。<br>出完整技术栈 + 全球上架 + 软著——想法、运营、技术，缺哪班，来哪班。</p>
     <div class="cta">
       <a href="#contact" class="btn-primary">来聊聊 →</a>
-      <a href="#faq" class="btn-secondary">先看规则</a>
+      <a href="#pool" class="btn-secondary">看看项目池</a>
     </div>
   </div>
 </section>
@@ -287,29 +333,72 @@
   <div class="container">
     <div class="section-header">
       <h2>模式</h2>
-      <p class="lead">不是我们帮你，是我们合伙。你把点子跑起来，我们把产品做出来。</p>
+      <p class="lead">我们是一伙纯开发：会做产品、会走流程，但不擅长想点子，也不擅长跑运营——你缺的那班，正好是我们缺的这班。一个人占两班，也行。</p>
     </div>
     <div class="model-grid">
       <div class="model-card">
-        <div class="label">你出</div>
-        <h3>点子 + 运营</h3>
+        <div class="label">项目主 · 出念头</div>
+        <h3>念头 + 场景</h3>
         <ul>
-          <li>一个能讲清楚的产品想法</li>
-          <li>目标用户的具体认知</li>
-          <li>可触达的第一批用户渠道</li>
-          <li>持续投入的时间和执行</li>
+          <li>一个念头，或一个困扰你的问题</li>
+          <li>为了收益，或只为解决具体诉求，都行</li>
+          <li>可以纯自用——做完只给你自己用</li>
         </ul>
       </div>
       <div class="model-card">
-        <div class="label">我们出</div>
-        <h3>技术 + 上架</h3>
+        <div class="label">运营方 · 出时间</div>
+        <h3>用户 + 增长</h3>
         <ul>
-          <li>完整技术栈 + 快速落地</li>
-          <li>App Store / Google Play / Windows 商店</li>
-          <li>国内各安卓应用市场上架</li>
-          <li>软件著作权代办（公司主体）</li>
+          <li>自己没想法，但有时间、有运营能力</li>
+          <li>挑感兴趣的项目，投入时间跑起来</li>
+          <li>配 AI 工具 + 无限 token + 多平台账号号池（限点火项目使用）</li>
         </ul>
       </div>
+      <div class="model-card">
+        <div class="label">我们 · 出技术</div>
+        <h3>技术 + 资质</h3>
+        <ul>
+          <li>帮你调研需求 + 完整技术栈 + 快速落地</li>
+          <li>App Store / Google Play / Windows / 国内安卓市场</li>
+          <li>企业资质：备案域名、微信支付宝支付、每月 5 个免费小程序认证、软著代办</li>
+        </ul>
+      </div>
+    </div>
+    <p class="model-note">念头和运营是一个人？经典模式照旧：<b>你出点子 + 运营，拿 80%</b>，我们出技术拿 20%，直接开工。</p>
+  </div>
+</section>
+
+<section id="pool">
+  <div class="container">
+    <div class="section-header">
+      <h2>项目池</h2>
+      <p class="lead">有念头的没时间跑，会运营的没项目做——池子里碰一碰。池子里放两种项目：要赚钱的，和解决一个具体问题的。</p>
+    </div>
+    <div class="pool-steps">
+      <div class="pool-step">
+        <div class="no">1</div>
+        <h3>投念头 · 先调研</h3>
+        <p>把念头讲给我们。我们先调研现有产品：能满足你的诉求，就到这为止，不折腾；达不到、或不会往你要的方向迭代，我们才开工。</p>
+      </div>
+      <div class="pool-step">
+        <div class="no">2</div>
+        <h3>自用，或挂池</h3>
+        <p>做完自用，到这一步就挺好。想推广？选好项目类型和给运营的分成档，挂进池子——对外只露摘要：品类 + 目标用户 + 一句话玩法。</p>
+      </div>
+      <div class="pool-step">
+        <div class="no">3</div>
+        <h3>运营方挑项目</h3>
+        <p>逛池子，看类型和分成档，挑自己感兴趣、够得着用户的项目，申请运营。盈利项目看得到份额，非盈利项目看得到要解决的问题。</p>
+      </div>
+      <div class="pool-step">
+        <div class="no">4</div>
+        <h3>碰面 · 开工</h3>
+        <p>三方碰面：分工、分成（如有）、退出条款签进协议，项目主点头解锁完整方案——我们做技术，运营方跑增长，项目主拍方向。</p>
+      </div>
+    </div>
+    <div class="pool-notes">
+      <div class="pool-note"><b>想法怎么保护？</b>池子里只放摘要，不看全文；有意向、碰面谈拢、签了协议，才解锁完整方案。协议带保密条款——我们撮合，不转述你的点子。配对不成，念头随时撤回，或你自己运营，走经典 80/20。</div>
+      <div class="pool-note"><b>非盈利项目是什么待遇？</b>为解决生活或工作里一个具体的问题而生，不以赚钱为目标：不谈分成、不设考核，想养就养，想停就停；可以纯自用，不挂池。哪天有了收入，转按盈利项目的规则谈。</div>
     </div>
   </div>
 </section>
@@ -318,16 +407,20 @@
   <div class="container">
     <div class="section-header">
       <h2>规则</h2>
-      <p class="lead">四条钉死，白纸黑字进协议，不靠信用不靠情面。</p>
+      <p class="lead">四条钉死，白纸黑字进协议，不靠信用不靠情面。分成口径统一：按平台结算后到账金额算，不含 App Store / Google 抽成。</p>
     </div>
     <div class="rules">
       <div class="rule">
         <div class="num">80 / 20</div>
-        <div class="desc">你拿 80%，我们拿 20%。按平台结算后到账金额算，不含 App Store / Google 抽成。</div>
+        <div class="desc">经典模式：点子 + 运营都你出，你拿 80%，我们拿 20%。</div>
+      </div>
+      <div class="rule">
+        <div class="num">20<small>%</small></div>
+        <div class="desc">撮合盈利项目：我们固定拿 20%。给运营多少由项目主定——默认档位里选一个，或自行商谈，写进三方协议，运营方挑项目时看得见。</div>
       </div>
       <div class="rule">
         <div class="num">1<small>万</small></div>
-        <div class="desc">项目到账 1 万，随时买断带走。代码、数据、上架权全部归你，我们 20% 到此为止。</div>
+        <div class="desc">项目累计到账 1 万，随时买断独立。代码、数据、上架权按协议归项目方，我们分成到此为止。</div>
       </div>
       <div class="rule">
         <div class="num">5<small>%</small></div>
@@ -335,7 +428,8 @@
       </div>
     </div>
     <p style="text-align:center; margin-top:36px; color:var(--muted); font-size:14px; font-family:'Source Han Sans SC','Noto Sans SC',sans-serif;">
-      买断前置条件：对方需先自备开发者账号（苹果有官方 App Transfer 机制），软著变更由我们代办。
+      买断前置条件：需先自备开发者账号（苹果有官方 App Transfer 机制），软著变更由我们代办。<br>
+      非盈利项目不谈分成、不设考核：想养就养，想停就停；一旦产生收入，转按盈利规则谈。
     </p>
   </div>
 </section>
@@ -348,44 +442,49 @@
     </div>
     <details class="faq-item">
       <summary>这是什么？</summary>
-      <p>一个合伙模式：你出点子 + 运营，我们出技术 + 上架。你负责把产品推向用户，我们负责把产品做出来。80/20 分成，按平台实际到账金额结算。</p>
+      <p>一个合伙 + 撮合模式：项目主出念头，运营方跑增长，我们出技术 + 上架。念头和运营在一个人手里，走经典 80/20；拆成两个人，盈利项目由项目主定运营分成档。另外也收非盈利项目——为了解决一个具体问题的那种，不谈分成，甚至可以纯自用。盈利项目按平台实际到账金额结算。</p>
     </details>
     <details class="faq-item">
-      <summary>我出个点子，值多少？</summary>
-      <p>项目收益的 80%。分成口径是平台结算后实际到账金额——不含 App Store（30%）或 Google（15-30%）的抽成，那部分平台抽走的钱跟我们之间的分成无关。</p>
+      <summary>我有个念头，但不确定值不值得做？</summary>
+      <p>来聊。我们先帮你调研现有产品：已经有能满足你的，那最好，一分钱不用花，念头落地成了；现有产品达不到你的诉求、或看不上它不会往你要的方向迭代，我们再为你开发。调研这步不收费，也不勉强。</p>
     </details>
     <details class="faq-item">
-      <summary>点子归谁？软著归谁？</summary>
-      <p>买断前，代码 + 数据 + 上架权挂在项目上，双方共有。买断后（项目到账 1 万），代码、数据、上架权全部归你，我们 20% 分成到此终止——你的项目纯粹是你的项目。软著挂我们公司主体的，买断时我们代办变更登记。</p>
+      <summary>我有想法，但没时间 / 不擅长运营，能来吗？</summary>
+      <p>能，这正是撮合模式为你准备的。项目入池，我们帮你找运营搭子，你只管拍方向、看数据，拿大头——给运营多少由你定档。中途想自己接手运营也可以，提前说好就行。</p>
     </details>
     <details class="faq-item">
-      <summary>买断啥条件？</summary>
-      <p>项目到账 1 万（对应我们到手 2000）时，你可以提出转移。前置条件：你自己先备好开发者账号（苹果有官方 App Transfer 机制，接收方必须先有账号）。软著挂公司主体的我们代办变更，周期和官费写进协议。对方无公司主体时，国内安卓市场只能转代码 + 素材，上架权维持原状，后续走 5% 陪跑。</p>
+      <summary>我会运营，但没有想法，能干嘛？</summary>
+      <p>逛项目池，按类型挑：盈利项目看得到项目主给的分成档，谈拢签三方协议，拿长期分成，项目跑得越好拿得越多，等于用时间入股；非盈利项目找的是同样被这个问题困扰的搭子，没有分成，但东西做出来你天天用。需要的话，我们提供多端多角色的 AI 工具和无限 token，以及国内外多个媒体平台的账号号池，免费供你跑点火计划的项目。</p>
     </details>
     <details class="faq-item">
-      <summary>不买断呢？</summary>
-      <p>不买断也行。5% 起，我们继续代维护迭代，长期陪你跑。这条线适合不想自己开账号、或想让我们长期兜底的人。</p>
+      <summary>想法会泄露吗？</summary>
+      <p>池子里只放摘要（品类 + 目标用户 + 一句话玩法），完整方案不公开。运营方有意向，先碰面、签协议（含保密条款），才解锁全文。配对不成，念头随时撤回。</p>
+    </details>
+    <details class="faq-item">
+      <summary>只想解决自己的问题，不公开也不赚钱，行吗？</summary>
+      <p>行。把困扰讲给我们：先调研现有产品，能满足就不折腾；满足不了，我们为你开发，做完交付你自己用——不挂池、不运营、不考核。哪天想推广了，随时挂池；哪天有了收入，转按盈利规则谈。</p>
+    </details>
+    <details class="faq-item">
+      <summary>项目到账 1 万以后呢？</summary>
+      <p>随时可申请买断独立：代码、数据、上架权按协议归项目方，我们分成到此为止。前置条件：先备好开发者账号（苹果有官方 App Transfer 机制），软著挂我们主体的由我们代办变更。不买断也行：5% 起，我们继续代维护迭代，长期陪你跑。</p>
     </details>
     <details class="faq-item">
       <summary>项目一直没起来怎么办？</summary>
-      <p><b>上架日起算，每年一考核。</b>看两件事：项目到账金额、MAU。<br>
-      <b>总闸门 3 年</b>——3 年内所有未达标分支共用硬顶，超了不再看数据一律下架。
+      <p><b>盈利项目：上架日起算，每年一看，主看 MAU，不看盈利。</b>有真人在用，我们就继续养。
       <br><br>
-      <b>项目到账 1 万</b>：随时可申请买断，归你自己（上面那条）。
+      <b>MAU ≥ 300</b>：项目续 1 年，接着跑。到账 1 万随时可买断。
       <br><br>
-      <b>一年下来没到 1 万，但 MAU ≥ 1000</b>：项目还在跑，续 1 年再考核。
+      <b>MAU &lt; 300</b>：坐下来聊——项目主想自己接手，代码和素材都给，体面退出；大家都想留且说得过去，也可以续。都不想留，下架。
       <br><br>
-      <b>一年下来没到 1 万，MAU &lt; 1000</b>：直接下架。
+      <b>总闸门 3 年</b>：3 年期满，MAU、到账、续期共识一样都没有，一律下架。
       <br><br>
-      <b>你觉得项目还有希望</b>：可申请续期，我们评估，最长 3 年。
+      <b>非盈利项目</b>：不设考核。任何一方想停就停，下架后代码留在原仓库、软著归属不变。
       <br><br>
-      <b>下架后怎么办</b>：下架 = 代码留在原仓库（谁仓库就留哪）+ 我们停止维护 + 不再提供任何支持。软著归属不变（挂你主体的保留你，挂我们主体的保留我们）。你拿它自己重新上架还是拿去重新做，我们不管。
-      <br><br>
-      <b>注：申请不等于决定。</b>想续不等于能续，具体看项目数据和你的评估。</p>
+      <b>注：申请不等于决定。</b>想续不等于能续，看数据，也看双方共识。</p>
     </details>
     <details class="faq-item">
-      <summary>为什么选择我们？</summary>
-      <p>0 成本先试想法，跑通了就是你的。<br><br>人力、算力、经验、技术栈、账号、主体都齐。开发和上架的坑替你趟，繁琐的事替你兜。</p>
+      <summary>为什么这么做？</summary>
+      <p>我们是一伙纯开发，做了多年外包。面向国内用户做产品时发现：备案、软著、上架这一套走下来非常繁琐耗时，对个人很不友好——连花 300 块认证的小程序，个人开发者也不能开通微信收款。我们刚好有企业资质，这些都走完了：备案域名、国内外服务器、微信支付宝线上支付、每月 5 个免费小程序认证名额。你的念头不用再等漫长审核，0 成本直接实现。<br><br>外包这条路越来越窄，我们也在转型。我们除了开发经验和接近无限的 token，缺的就是想法和运营——如果刚好彼此需要，就来聊。</p>
     </details>
   </div>
 </section>
@@ -393,21 +492,19 @@
 <section id="contact">
   <div class="container">
     <div class="section-header">
-      <h2>申请合作</h2>
-      <p class="lead">聊聊前，想清楚这三个。想不清楚也不急，直接聊也行。</p>
+      <h2>来聊聊</h2>
+      <p class="lead">不用想清楚再来，一个念头就能聊。对号入座，开口就行。</p>
     </div>
     <div class="contact-wrap">
       <div class="contact-info">
-        <h3>聊聊前，想清楚这三个</h3>
-        <p>不用一口气答完，想好了我们聊也行。</p>
-        <ol>
-          <li>你的用户是谁，用一句话说清楚</li>
-          <li>第一批人从哪来，你现在手上有没有渠道</li>
-          <li>你的项目解决什么问题</li>
-        </ol>
-        <div style="margin-top:22px;">
-          <p class="q-text" style="margin-top:0;">先聊聊，想清楚再写。加个微信，三题在聊里答也行，不着急。</p>
+        <h3>对号入座，开口就行</h3>
+        <p>加微信时说一句你是哪种：</p>
+        <div class="chips">
+          <span class="chip">我有点子</span>
+          <span class="chip">我会运营</span>
+          <span class="chip">都有</span>
         </div>
+        <p class="q-text">投念头、申请运营、答疑，都在聊里进行。</p>
       </div>
       <div class="contact-card">
         <div class="qr-slot">
@@ -426,7 +523,7 @@
 
 <footer>
   <div class="container">
-    <p>点火计划 · 你有想法，我们点火 · 80 / 20 分成，项目到账 1 万随时带走</p>
+    <p>点火计划 · 一个念头，就来试一试 · 盈利与非盈利项目都接 · 到账 1 万随时带走</p>
     <p style="margin-top:6px;font-size:12px;opacity:.6"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener" style="color:inherit">皖ICP备2026045163号</a></p>
   </div>
 </footer>
