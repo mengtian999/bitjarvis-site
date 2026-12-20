@@ -211,7 +211,7 @@
   }
   .contact-wrap {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px;
     background: var(--card);
     padding: 48px;
@@ -226,11 +226,13 @@
     padding: 24px;
     background: var(--bg);
     border: 2px dashed var(--line);
-    margin-bottom: 16px;
+    max-width: 280px;
+    margin: 0 auto 16px;
   }
   .contact-card .qr-slot img {
     max-width: 100%;
     max-height: 380px;
+    height: auto;
     display: block;
     margin: 0 auto;
     cursor: pointer;
@@ -284,6 +286,17 @@
     text-align: center;
   }
   .contact-card .caption { font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 14px; color: var(--muted); }
+  .contact-info .gh-qr {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+    padding: 16px;
+    background: var(--bg);
+    border: 2px dashed var(--line);
+  }
+  .contact-info .gh-qr img { width: 96px; height: 96px; display: block; }
+  .contact-info .gh-qr p { margin: 0; font-size: 12px; line-height: 1.7; text-align: left; }
 
   /* FOOTER */
   footer { border-top: 1px solid var(--line); padding: 32px 0; text-align: center; color: var(--muted); font-family: "Source Han Sans SC", "Noto Sans SC", sans-serif; font-size: 13px; }
@@ -308,7 +321,7 @@
 
 <header>
   <div class="container nav">
-    <div class="brand">BIT点火<span>计划</span></div>
+    <div class="brand">BIT<span>点火计划</span></div>
     <nav class="nav-links">
       <a href="#model">模式</a>
       <a href="#pool">项目池</a>
@@ -506,6 +519,10 @@
           <span class="chip">都有</span>
         </div>
         <p class="q-text">投念头、申请运营、答疑，都在聊里进行。</p>
+        <div class="gh-qr">
+          <img src="gh-qr.jpg" alt="公众号二维码" width="430" height="430">
+          <p>关注公众号 · 看项目动态<br>微信里长按识别，或打开微信「扫一扫」</p>
+        </div>
       </div>
       <div class="contact-card">
         <div class="qr-slot">
@@ -517,13 +534,6 @@
           <img src="wxrwm.jpg" alt="微信名片二维码">
           <p>在微信内：长按上方二维码 → 识别图中二维码<br>在微信外：长按保存图片，再打开微信「扫一扫」</p>
         </div>
-      </div>
-      <div class="contact-card">
-        <div class="qr-slot">
-          <img src="gh-qr.jpg" alt="公众号二维码" width="430" height="430">
-        </div>
-        <p class="caption">关注公众号 · 看项目动态</p>
-        <p class="qr-hint">微信里长按识别，或打开微信「扫一扫」。</p>
       </div>
     </div>
   </div>
